@@ -1,0 +1,36 @@
+{
+  "name": "clickup-school-followup",
+  "description": "Daily scan of the BS.C Computer-Science HIT ClickUp space for due-soon and overdue tasks. Produces a TickTick digest and a ClickUp chat message at 07:00 Asia/Jerusalem.",
+  "schedule": {
+    "cronUtc": "0 4 * * *",
+    "timezone": "Asia/Jerusalem",
+    "humanReadable": "Every day at 07:00 Asia/Jerusalem (IDT) / 06:00 (IST)",
+    "dstNote": "Cron is fixed UTC. During Israel DST (≈late Mar–late Oct) fires at 07:00 local; during winter standard time fires at 06:00 local. Switch to '0 5 * * *' if you want winter-aligned 07:00."
+  },
+  "promptFile": "prompt.md",
+  "requiredMcps": [
+    "claude_ai_ClickUp",
+    "claude_ai_Ticktick"
+  ],
+  "constants": {
+    "clickup": {
+      "workspaceId": "90182652995",
+      "schoolSpaceId": "901810783479",
+      "schoolSpaceName": "BS.C Computer-Science HIT",
+      "fallbackChannelId": "6-901817664352-8",
+      "fallbackChannelName": "General",
+      "targetChannelName": "School Follow-up"
+    },
+    "ticktick": {
+      "projectId": "66ae007ec71c710000000256",
+      "projectName": "📚משימות"
+    },
+    "dueWindowHours": 72
+  },
+  "routineId": "trig_016fqBFXTC3xQ39d8UqGcQJY",
+  "routineUrl": "https://claude.ai/code/routines/trig_016fqBFXTC3xQ39d8UqGcQJY",
+  "environmentId": "env_0183qNQ4iMApkyDnjnE2juuM",
+  "model": "claude-sonnet-4-6",
+  "lastRegisteredAt": "2026-04-29T13:20:43Z",
+  "owner": "lankrydaniel7@gmail.com"
+}
